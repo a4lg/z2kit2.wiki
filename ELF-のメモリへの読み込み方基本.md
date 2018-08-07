@@ -233,5 +233,5 @@ LOAD 0x00000db8 0x00200db8 0x00200db8 0x00000258 0x00001288  RW     0x200000
 | ---------- | -------------------- |
 | Offset     | p_offset             |
 | VirtAddr   | p_vaddr              |
-| FileSiz    | p_filesz   　         |
-| MemSiz     | p_memsz  　           |
+| FileSiz    | p_filesz             |
+| MemSiz     | p_memsz              |
